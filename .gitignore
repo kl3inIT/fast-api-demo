@@ -1,0 +1,170 @@
+# ============================
+# Python / FastAPI / PyCharm
+# ============================
+
+# ---- Python cache & build ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Virtual environment ----
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+
+# ---- Distribution / packaging ----
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ---- Unit test / coverage ----
+.coverage
+.tox/
+.nox/
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ---- PyInstaller ----
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# ---- Logs and local data ----
+*.log
+*.pot
+*.pyproject
+*.mo
+*.tmp
+*.bak
+*.swp
+
+# ---- IDE configs ----
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ---- VSCode (if you switch IDE) ----
+.vscode/
+
+# ---- Mac / Windows system files ----
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- Jupyter / IPython ----
+.ipynb_checkpoints
+*.ipynb
+jupyter_notebook_config.py
+
+# ---- Mypy / Type checking ----
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# ---- Pydantic cache ----
+.pdm.toml
+.pdm.lock
+.pyre/
+.pytype/
+
+# ---- FastAPI / Uvicorn / Logs ----
+uvicorn.log
+*.sqlite3
+*.db
+instance/
+*.pid
+
+# ---- Docker / Compose ----
+.docker/
+docker-compose.override.yml
+*.env.local
+*.env.dev
+*.env.test
+*.env.prod
+
+# ---- Byte-compiled / temporary ----
+*.pyc
+*.pyo
+*.pyd
+
+# ---- Coverage reports ----
+htmlcov/
+
+# ---- Poetry ----
+poetry.lock
+# If you use poetry cache dirs
+.poetry/
+
+# ---- Pipenv ----
+Pipfile.lock
+
+# ---- Local config files ----
+.env
+.env.*
+!.env.example
+
+# ---- JetBrains / PyCharm special ----
+# PyCharm lưu thông tin session & window layout
+# không nên commit các file như workspace.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries/
+.idea/httpRequests/
+.idea/shelf/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/usage.statistics.xml
+.idea/modules.xml
+.idea/libraries/
+.idea/vcs.xml
+
+# ---- Ruff / Linter / Formatter ----
+.ruff_cache/
+.black/
+.isort.cfg
+.prettierignore
+.prettierrc
+.editorconfig
+
+# ---- Project specific ----
+# ví dụ: static files, temporary upload folder
+media/
+uploads/
+tmp/
+staticfiles/
+
+# ---- PyCharm Remote Interpreters ----
+.idea/remote-mappings.xml
+.idea/remote-targets.xml
+
+# ---- Git itself ----
+.gitignore
+.gitattributes
+
+# ============================
+# End of .gitignore
+# ============================
